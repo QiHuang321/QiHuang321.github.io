@@ -1,5 +1,9 @@
 [
   {
+    "date": "Dec 2026",
+    "html": "🎉 Our paper <a href=\"#pub-pvi-dpo\"><strong>PVI-DPO</strong></a> was accepted at <strong>AAAI 2027</strong>!"
+  },
+  {
     "date": "Oct 2026",
     "html": "🎉 Our paper <a href=\"https://ieeexplore.ieee.org/abstract/document/11749675\" target=\"_blank\" rel=\"noopener\"><strong>QEGF</strong></a> is now available online in <strong>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</strong>!"
   },

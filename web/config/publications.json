@@ -286,7 +286,7 @@
       }
     ],
     "venue": "AAAI 2027",
-    "status": "Submitted",
+    "status": "Accepted",
     "group": "ml",
     "tags": [
       "Video inpainting",
@@ -294,6 +294,6 @@
     ],
     "links": [],
     "abstract": "Learns video-inpainting preferences by contrasting ground-truth clips with carefully selected model failures localized to the masked region. A region-aware, winner-safe DPO objective emphasizes masked regions and boundaries while protecting the preferred reconstruction.",
-    "citation": "Jia Huang, Hongyou Zhou, Qi Huang, Hongbin Liu, Peng Zhang, Zhengqi Sun, Lumin Xu. PVI-DPO: Perceptual Video Inpainting via Informative-Safe Preference Mining and Region-Aware Direct Preference Optimization. AAAI 2027. Submitted."
+    "citation": "Jia Huang, Hongyou Zhou, Qi Huang, Hongbin Liu, Peng Zhang, Zhengqi Sun, Lumin Xu. PVI-DPO: Perceptual Video Inpainting via Informative-Safe Preference Mining and Region-Aware Direct Preference Optimization. AAAI 2027. Accepted."
   }
 ]
